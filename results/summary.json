@@ -1,0 +1,108 @@
+{
+  "split_count": 10,
+  "test_patients_per_split": 114,
+  "median_subset_size": 20,
+  "model_ladder": {
+    "Random forest, 30 features": {
+      "Accuracy (%)": 94.47,
+      "Accuracy SD (%)": 2.38,
+      "AUC (%)": 98.61,
+      "Brier x1000": 39.66,
+      "ECE x1000": 45.63,
+      "Missed cancers per 1000": 33.33,
+      "False alarms per 1000": 21.93,
+      "Cost per 1000": 188.6
+    },
+    "Equal vote raw, 30 features": {
+      "Accuracy (%)": 96.93,
+      "Accuracy SD (%)": 0.95,
+      "AUC (%)": 99.36,
+      "Brier x1000": 26.34,
+      "ECE x1000": 37.08,
+      "Missed cancers per 1000": 19.3,
+      "False alarms per 1000": 11.4,
+      "Cost per 1000": 107.89
+    },
+    "Equal vote raw, ranked features": {
+      "Accuracy (%)": 96.84,
+      "Accuracy SD (%)": 1.11,
+      "AUC (%)": 99.36,
+      "Brier x1000": 27.0,
+      "ECE x1000": 40.21,
+      "Missed cancers per 1000": 21.05,
+      "False alarms per 1000": 10.53,
+      "Cost per 1000": 115.79
+    },
+    "Brier weighted calibrated, 30 features": {
+      "Accuracy (%)": 96.67,
+      "Accuracy SD (%)": 1.48,
+      "AUC (%)": 99.32,
+      "Brier x1000": 28.18,
+      "ECE x1000": 55.88,
+      "Missed cancers per 1000": 22.81,
+      "False alarms per 1000": 10.53,
+      "Cost per 1000": 124.56
+    },
+    "TrustLens core": {
+      "Accuracy (%)": 96.67,
+      "Accuracy SD (%)": 0.81,
+      "AUC (%)": 99.34,
+      "Brier x1000": 28.05,
+      "ECE x1000": 54.4,
+      "Missed cancers per 1000": 23.68,
+      "False alarms per 1000": 9.65,
+      "Cost per 1000": 128.07
+    }
+  },
+  "cost_threshold": {
+    "Fixed 0.50": {
+      "Mean threshold": 0.5,
+      "Accuracy (%)": 96.67,
+      "Missed cancers per 1000": 23.68,
+      "False alarms per 1000": 9.65,
+      "Cost per 1000": 128.07,
+      "Cost SD per 1000": 42.61
+    },
+    "Bayes 1 in 6": {
+      "Mean threshold": 0.17,
+      "Accuracy (%)": 93.42,
+      "Missed cancers per 1000": 8.77,
+      "False alarms per 1000": 57.02,
+      "Cost per 1000": 100.88,
+      "Cost SD per 1000": 36.34
+    },
+    "Empirical on calibration part": {
+      "Mean threshold": 0.48,
+      "Accuracy (%)": 96.75,
+      "Missed cancers per 1000": 21.93,
+      "False alarms per 1000": 10.53,
+      "Cost per 1000": 120.18,
+      "Cost SD per 1000": 85.15
+    }
+  },
+  "conformal_gate": {
+    "Coverage of true label": {
+      "Mean": 0.9535,
+      "SD": 0.016
+    },
+    "Referral rate": {
+      "Mean": 0.0237,
+      "SD": 0.0211
+    },
+    "Accuracy on accepted": {
+      "Mean": 0.9768,
+      "SD": 0.0128
+    },
+    "Missed cancers among accepted": {
+      "Mean": 1.8,
+      "SD": 1.2293
+    }
+  },
+  "feature_stability": {
+    "mutual_info": 0.895,
+    "anova_f": 0.982,
+    "rf_importance": 0.822,
+    "l1_logit": 0.579,
+    "CFR": 0.846
+  }
+}

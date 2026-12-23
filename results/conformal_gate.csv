@@ -1,0 +1,5 @@
+,Mean,SD
+Coverage of true label,0.9535,0.016
+Referral rate,0.0237,0.0211
+Accuracy on accepted,0.9768,0.0128
+Missed cancers among accepted,1.8,1.2293

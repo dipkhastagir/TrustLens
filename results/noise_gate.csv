@@ -1,0 +1,9 @@
+Calibration,Noise level,Coverage,Referral rate,Accuracy on accepted,Missed cancers among accepted
+Noise aware,0.0,0.9649,0.0167,0.9742,2.0
+Noise aware,0.25,0.9614,0.0123,0.9663,3.0
+Noise aware,0.5,0.943,0.0132,0.9484,3.3
+Noise aware,1.0,0.9132,0.0254,0.9253,3.2
+Standard,0.0,0.9535,0.0237,0.9768,1.8
+Standard,0.25,0.9456,0.0237,0.9686,2.7
+Standard,0.5,0.9325,0.0219,0.9532,3.0
+Standard,1.0,0.8904,0.043,0.9301,2.7

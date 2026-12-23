@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: "TrustLens: A Diagnosis Pipeline That Knows When to Ask for Help"
+type: software
+license: MIT
+repository-code: "https://github.com/dipkhastagir/TrustLens"
+authors:
+  - family-names: Khastagir
+    given-names: Dip
+  - family-names: Richita
+    given-names: Rashna Rahman
+  - family-names: Molla
+    given-names: Md. Shohan
+  - family-names: Bhuiyan
+    given-names: Mesbah Uddin
+keywords:
+  - trustworthy machine learning
+  - conformal prediction
+  - calibration
+  - cost sensitive decisions
+  - breast cancer

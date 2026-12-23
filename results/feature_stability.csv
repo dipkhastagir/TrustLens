@@ -1,0 +1,6 @@
+,Top 10 stability (Jaccard overlap)
+mutual_info,0.895
+anova_f,0.982
+rf_importance,0.822
+l1_logit,0.579
+CFR,0.846

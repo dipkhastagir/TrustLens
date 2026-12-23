@@ -1,0 +1,4 @@
+Threshold rule,Mean threshold,Accuracy (%),Missed cancers per 1000,False alarms per 1000,Cost per 1000,Cost SD per 1000
+Fixed 0.50,0.5,96.67,23.68,9.65,128.07,42.61
+Bayes 1 in 6,0.17,93.42,8.77,57.02,100.88,36.34
+Empirical on calibration part,0.48,96.75,21.93,10.53,120.18,85.15

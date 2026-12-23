@@ -1,0 +1,11 @@
+Consensus rank,Feature
+1,worst radius
+2,worst concave points
+3,worst area
+4,mean concave points
+5,worst perimeter
+6,mean perimeter
+7,worst concavity
+8,radius error
+9,mean concavity
+10,mean radius

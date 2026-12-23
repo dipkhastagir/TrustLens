@@ -1,0 +1,9 @@
+Comparison,Metric,Mean difference,Wilcoxon p
+"Random forest, 30 features to TrustLens core",Accuracy,0.0219,0.0117
+"Equal vote raw, 30 features to TrustLens core",Accuracy,-0.0026,0.5
+"Random forest, 30 features to TrustLens core",Brier score,-0.0116,0.002
+"Equal vote raw, 30 features to TrustLens core",Brier score,0.0017,0.0273
+"Random forest, 30 features to TrustLens core",ECE,0.0088,0.0371
+"Equal vote raw, 30 features to TrustLens core",ECE,0.0173,0.0098
+Fixed 0.50 to Bayes 1 in 6,Cost per 100 patients,-2.7193,0.1562
+Fixed 0.50 to Empirical on calibration part,Cost per 100 patients,-0.7895,0.9375

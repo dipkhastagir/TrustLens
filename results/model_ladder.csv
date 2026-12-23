@@ -1,0 +1,6 @@
+Model,Accuracy (%),Accuracy SD (%),AUC (%),Brier x1000,ECE x1000,Missed cancers per 1000,False alarms per 1000,Cost per 1000
+"Random forest, 30 features",94.47,2.38,98.61,39.66,45.63,33.33,21.93,188.6
+"Equal vote raw, 30 features",96.93,0.95,99.36,26.34,37.08,19.3,11.4,107.89
+"Equal vote raw, ranked features",96.84,1.11,99.36,27.0,40.21,21.05,10.53,115.79
+"Brier weighted calibrated, 30 features",96.67,1.48,99.32,28.18,55.88,22.81,10.53,124.56
+TrustLens core,96.67,0.81,99.34,28.05,54.4,23.68,9.65,128.07
